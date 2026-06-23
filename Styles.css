@@ -1,0 +1,221 @@
+* ESTILOS GENERALES */
+/* Reset básico para eliminar márgenes y paddings por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #444;
+    background-color: #e493c2;
+}
+
+/* HEADER */
+.header {
+    background: #a8d5ba; /* Verde pastel */
+    color: #4a4a4a;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo h1 {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.8rem;
+    color: #4a4a4a;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav ul li a {
+    color: #4a4a4a;
+    text-decoration: none;
+    margin-left: 2rem;
+    transition: color 0.3s;
+    font-weight: bold;
+}
+
+.nav ul li a:hover {
+    color: #d88fa2; /* Rosa pastel */
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: url('../img/dumplings.jpg.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px; /* Compensa el header fixed */
+}
+
+.hero-content h2 {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 2rem;
+}
+
+/* Botón */
+.btn {
+    display: inline-block;
+    background: #d88fa2; /* Rosa pastel */
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #c2728f; /* Rosa más fuerte */
+}
+
+/* MENÚ */
+.imagen-intermedia {
+    text-align: center;
+    margin: 3rem 0; /* separa la imagen del hero y del menú */
+}
+
+.imagen-intermedia img {
+    max-width: 90%; /* que no se salga de la pantalla */
+    height: auto;
+    border-radius: 10px; /* opcional, bordes redondeados */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* opcional, sombra */
+}
+
+.menu {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.menu h2 {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #587b6a; /* Verde suave */
+}
+
+.menu-category {
+    margin-bottom: 3rem;
+}
+
+.menu-category h3 {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #4a4a4a;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.menu-item {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item h3 {
+    padding: 1rem;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.2rem;
+    color: #587b6a;
+}
+
+.menu-item span {
+    color: #d88fa2;
+    font-weight: bold;
+}
+
+/* ASIDE */
+.aside {
+    background: #f6f1f5; /* Rosa muy claro pastel */
+    padding: 2rem;
+    margin: 2rem;
+    border-radius: 10px;
+}
+
+.aside h3 {
+    font-family: 'Quicksand', sans-serif;
+    margin-bottom: 1rem;
+    color: #4a4a4a;
+}
+
+/* FOOTER */
+.footer {
+    background: #a8d5ba;
+    color: #4a4a4a;
+    text-align: center;
+    padding: 2rem;
+}
+
+.footer address {
+    font-style: normal;
+    margin-top: 1rem;
+}
+
+.footer a {
+    color: #d88fa2;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .nav ul {
+        margin-top: 1rem;
+    }
+
+    .nav ul li a {
+        margin-left: 1rem;
+    }
+
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cuestionario iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 800px;
+}

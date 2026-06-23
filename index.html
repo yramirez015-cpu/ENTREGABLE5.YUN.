@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+¡Obligatorio! Indica al navegador que este es un documento HTML5.
+No es una etiqueta HTML, sino una declaración.
+-->
+<html lang="es">
+<!--
+<html>: Raíz del documento.
+- lang="es": Define el idioma principal de la página (español).
+  Importante para:
+  1. Accesibilidad (lectores de pantalla).
+  2. SEO (búsquedas en español).
+  3. Traducciones automáticas.
+-->
+<head>
+<!--
+<head>: Contiene metadatos (información técnica), enlaces a CSS/JS,
+y el título de la página. No se muestra visualmente.
+-->
+<meta charset="UTF-8">
+<meta name="keywords" content="HTML, CSS, JavaScript">
+<meta name="author" content="Yunuen Ramirez">
+<meta name="copyright" content="© 2025 Yunuen Ramirez">
+
+<!--
+- charset="UTF-8": Codificación de caracteres.
+- UTF-8 incluye símbolos internacionales (ñ, á, ü, emojis, etc.).
+- Evita errores de visualización con caracteres especiales.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+- viewport: Configura cómo se adapta la página a dispositivos móviles.
+- width=device-width : Ajusta el ancho al dispositivo.
+- initial-scale=1.0 : Sin zoom inicial (escala 100%).
+-->
+<title>Yun's postres | Repostreria</title>
+<!--
+- <title>: Título de la pestaña del navegador y resultado en buscadores.
+- Máx. 60 caracteres para SEO.
+-->
+<!-- Acontinuación con ;on re; enlazo mi script de css-->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<link rel="stylesheet" href="styles.css">
+<!--
+- Enlaza el archivo CSS.  rel="stylesheet" define la relación.
+- href : Ruta relativa al archivo CSS.
+-->
+<link rel="icon" href="favicon.ico">
+<!--
+- Favicon: ícono pequeño en la pestaña del navegador.
+- Formatos soportados: .ico, .png, .svg.
+-->
+</head>
+<body>
+<!--
+<body>: Contiene TODO el contenido visible de la página.
+-->
+<header class="header">
+<!--
+<header>: Cabecera de la página o de una sección.
+- Usualmente contiene logo, menú de navegación o buscador.
+- class="header" : Para estilos CSS (opcional pero recomendado).
+-->
+<div class="logo">
+<h1>Yun's postres</h1>
+<!-- <h1>: Título principal (solo uno por página para SEO). -->
+<p>Una delicia de sabores</p>
+</div>
+<nav class="nav">
+<!--
+<nav>: Menú de navegación principal.
+- Debe contener enlaces importantes (Inicio, Menú, etc.).
+-->
+<ul>
+<li><a href="#inicio">INICIO</a></li>
+<!--
+- href="#inicio" : Enlace ancla (scroll a la sección con id="inicio").
+- Los enlaces en <nav> suelen ser relativos o de anclaje.
+-->
+<li><a href="#menu">MENÚ</a></li>
+<li><a href="#reservas">RESERVAS</a></li>
+  </section>
+<li><a href="#contacto">CONTACTO</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<!--
+<main>: Contenido principal único del documento.
+- Solo debe haber uno por página.
+- No incluye cabecera, pie de página o barras laterales.
+-->
+<section id="inicio" class="hero">
+<!--
+<section>: Agrupa contenido temático relacionado.
+- id="inicio" : Identificador único para enlaces ancla.
+- class="hero" : Para estilizar esta sección como "hero" (portada).
+-->
+<div class="hero-content">
+<h2>Bienvenidos a la postreria con mejor el sabor</h2>
+<!--
+- <h2>: Subtítulo (jerarquía después de <h1>).
+- Usa <h2> a <h6> para estructurar contenidos.
+-->
+<p>Descubre nuestra postreria con sabores unicos</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfwt-S46GxavdNQd46_nY2Y8ekiaQqjKs2MpzQwH0re8_gf1A/viewform?usp=dialog" class="btn">Reservar</a>
+<!--
+- .btn : Clase CSS para estilizar el botón.
+-->
+</div>
+</section>
+
+<section class="imagen-intermedia">
+    <img src="portada.jpg" alt="Imagen intermedia">
+</section>
+
+<section id="menu" class="menu">
+<h2>Nuestro Menú</h2>
+<article class="menu-category">
+<!--
+<article>: Contenido independiente y autocontenido.
+- Ej: Una categoría de menú que podría reutilizarse en otra página.
+-->
+<h3>Entradas</h3>
+<!-- <h3>: Subtítulo dentro de <article>. -->
+  <div class="menu-filters">
+    <button class="filter-btn active" data-category="all">Todo</button>
+    <button class="filter-btn" data-category="entradas">Entradas</button>
+    <button class="filter-btn" data-category="plato fuerte">Desayunos</button>
+    <button class="filter-btn" data-category="bebidas">Por piezas</button>
+</div>
+
+<div class="menu-items" data-category="entradas">
+<div class="menu-item">
+        <img src="dona.jpg.jpg" alt="dona">
+        <h3>Crazy donas <span>$80</span></h3>
+    </div>
+
+    <div class="menu-item">
+        <img src="hotcakes.jpg.jpg" alt="hotcakes">
+        <h3>orden de Hot cakes <span>$60</span></h3>
+    </div>
+
+    <div class="menu-item">
+        <img src="pastel.jpg.jpg" alt="pastel">
+        <h3>rebanada de Pastel <span>$40</span></h3>
+    </div>
+    <!--Vamos a colocar los demas-->
+    <div class="menu-items">
+      <!--Los items se cargan dinámicamente de JS-->
+    </div>
+  </section>
+
+
+<!--
+data-category : Atributo personalizado para filtrar con JS.
+Se accede con: element.dataset.category.
+-->
+</div>
+</article>
+</section>
+<!--<article class="menu-category"-->
+<!-- <h3>Entradas<h3>-->
+<!-- <h3>: Subtítulo dentro de <article>. -
+<!--</div>-->
+<!-- </article>-->
+ <!-- <section>-->
+
+
+</main>
+
+<aside class="aside">
+<!--
+<aside>: Contenido secundario o relacionado indirectamente.
+- Ej: Promociones, enlaces externos, publicidad.
+-->
+<h3>PROMOCIONES</h3>
+<p>Martes y Jueves los postres al 3x2</p>
+</aside>
+
+<footer id="contacto" class="footer">
+       <div class="footer-content">
+        <!--
+          <footer>: Pie de página con información de contacto, copyright, etc.
+          - Puede usarse también al final de <article> o <section>.
+        -->
+        <address>
+            <!--
+              <address>: Información de contacto (física, email, teléfono).
+              - Los navegadores/SEO lo asocian a datos de ubicación.
+            -->
+            Calle del Cerro de las Campanas 98, 54040 Tlalnepantla de Baz, México <br>
+            Teléfono: <a href="tel:+156456789">+123 456 789</a>
+            <!-- 
+              href="tel:+123456789": Enlace para llamar desde móviles.
+            -->
+        </address>
+        <!-- Copyright -->
+        <p class="copyright">&copy; 2025 Yun's Yun's Postres</p>
+        
+        <!-- Redes sociales -->
+        <div class="social">
+            <a href="#" aria-label="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="#" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            
+        </div>
+
+      </div>
+    </footer>
+     <script src="script1.js"></script>
+</body>
+</html>
